@@ -1,0 +1,8 @@
+---
+# Arahan untuk cPanel Git Version Control:
+# salin fail app ke aidil.kvkslaunchpad.com/kantin/ apabila "Deploy HEAD Commit" ditekan
+deployment:
+  tasks:
+    - export DEPLOYPATH=$HOME/public_html/kantin/
+    - /bin/mkdir -p $DEPLOYPATH
+    - /bin/cp -R index.html manifest.json sw.js css js img $DEPLOYPATH
