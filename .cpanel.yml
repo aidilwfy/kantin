@@ -6,3 +6,6 @@ deployment:
     - export DEPLOYPATH=$HOME/public_html/kantin/
     - /bin/mkdir -p $DEPLOYPATH
     - /bin/cp -R index.html manifest.json sw.js css js img $DEPLOYPATH
+    # Digital Asset Links: sahkan app Android (TWA) io.github.aidilwfy.kantin
+    - /bin/mkdir -p $HOME/public_html/.well-known/
+    - /bin/cp .well-known/assetlinks.json $HOME/public_html/.well-known/
